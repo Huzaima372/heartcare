@@ -1,0 +1,54 @@
+[
+  {
+    "feature": "thal",
+    "importance": 0.14500185707145008
+  },
+  {
+    "feature": "cp",
+    "importance": 0.12408182951116235
+  },
+  {
+    "feature": "ca",
+    "importance": 0.12010520594567807
+  },
+  {
+    "feature": "oldpeak",
+    "importance": 0.10868907239195515
+  },
+  {
+    "feature": "thalach",
+    "importance": 0.09319234019359193
+  },
+  {
+    "feature": "age",
+    "importance": 0.07804451114220264
+  },
+  {
+    "feature": "chol",
+    "importance": 0.07646374963556885
+  },
+  {
+    "feature": "slope",
+    "importance": 0.06835007979483344
+  },
+  {
+    "feature": "trestbps",
+    "importance": 0.06707157968274113
+  },
+  {
+    "feature": "exang",
+    "importance": 0.045132258122545066
+  },
+  {
+    "feature": "sex",
+    "importance": 0.03351991772030125
+  },
+  {
+    "feature": "restecg",
+    "importance": 0.03204460823458685
+  },
+  {
+    "feature": "fbs",
+    "importance": 0.008302990553383204
+  }
+]

@@ -1,0 +1,18 @@
+# Render Blueprint — HeartCare AI backend.
+# Render dashboard → New → Blueprint → select this repository.
+services:
+  - type: web
+    name: heartcare-ai-api
+    runtime: python
+    plan: free
+    rootDir: backend
+    # verify_model.py fails the build if the saved model cannot be loaded
+    buildCommand: pip install --upgrade pip && pip install -r requirements.txt && python scripts/verify_model.py
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT --proxy-headers --forwarded-allow-ips="*"
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.8
+      - key: CORS_ORIGINS
+        value: "*"   # after deploying the frontend: https://your-app.vercel.app
